@@ -1,4 +1,4 @@
 Come here to discover where things are!
 
 #### Automation
-[Python Scripts](Python Scripts)
+[Python Scripts](https://github.com/meddlin/cpat/wiki/Python-Scripts)
