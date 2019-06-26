@@ -10,8 +10,9 @@ Feel free to reference this as much as needed. All of the answers are *technical
 - MS Office Fabric UI -- [https://developer.microsoft.com/en-us/fabric#/](https://developer.microsoft.com/en-us/fabric#/)
 - Meteor React tutorial -- [https://www.meteor.com/tutorials/react/creating-an-app](https://www.meteor.com/tutorials/react/creating-an-app)
 
-### Meteor/React specific
+### Other specifics
 
+- `withFormik` -- [https://jaredpalmer.com/formik/docs/api/withformik](https://jaredpalmer.com/formik/docs/api/withformik)
 - `withTracker` -- [https://guide.meteor.com/react.html#using-withTracker](https://guide.meteor.com/react.html#using-withTracker)
 
 Putting it all together, this solution combines wrapper components and higher-order components as major pieces of the design. Be sure to have a passing understanding of those before continuing.
@@ -35,9 +36,8 @@ Company = {
 }
 ```
 
-simpl-schema npm package -- [https://www.npmjs.com/package/simpl-schema](https://www.npmjs.com/package/simpl-schema)
-
-`npm install simpl-schema --save`
+> For easier Meteor/MongoDB habits, here's the package referenced above. \
+> `npm install simpl-schema --save` [https://www.npmjs.com/package/simpl-schema](https://www.npmjs.com/package/simpl-schema)
 
 ### Wrapper-component design
 
@@ -69,7 +69,7 @@ So, we have our imports setup, and this is the basic boilerplate for a tradition
 Replace the `render()` function with the following; *I've included the class definition for easy copy/paste points.*
 
 ```js
-class CreateForm extends Component {
+class CompanyCreateForm extends Component {
 	render() {
 		const { 
 			values,
@@ -114,3 +114,9 @@ class CreateForm extends Component {
 	}
 };
 ```
+
+Alright. That's quite a bit, but it's simple. 
+
+We've pulled in `<Form>` from `formik`, but notice we don't have to do anything special for the base `<form>` HTML tag this abstracts away from. We simply declare it, and `formik` knows we're creating a form.
+
+Notice `<TextField>` and `<PrimaryButton>` are coming directly from Fabric UI. This might seem confusing (because `formik` supplies its own *very similar* components for the same job!), but the short answer is this: These components are abstracting `<input>` and `<button>` HTML tags--*the same tags `formik` is expecting ***and*** handling behind the scenes here*--only the Fabric UI components are automatically supplying some styling. So, use the Fabric UI components *wherever* you see fit!
