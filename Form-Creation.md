@@ -120,3 +120,35 @@ Alright. That's quite a bit, but it's simple.
 We've pulled in `<Form>` from `formik`, but notice we don't have to do anything special for the base `<form>` HTML tag this abstracts away from. We simply declare it, and `formik` knows we're creating a form.
 
 Notice `<TextField>` and `<PrimaryButton>` are coming directly from Fabric UI. This might seem confusing (because `formik` supplies its own *very similar* components for the same job!), but the short answer is this: These components are abstracting `<input>` and `<button>` HTML tags--*the same tags `formik` is expecting ***and*** handling behind the scenes here*--only the Fabric UI components are automatically supplying some styling. So, use the Fabric UI components *wherever* you see fit!
+
+Let's tie in the formik controls using `withFormik()`.
+
+```js
+const formikEnhancer = withFormik({
+	mapPropsToValues({ name, relations }) {
+		return {
+			name: name || '',
+			relations: relations || ''
+		}
+	},
+	validationSchema: Yup.object().shape({
+		name: Yup.string().required("Name is required.")
+	}),
+	handleSubmit: (values, { props, setSubmitting }) => {
+		const { name, relations } = values;
+		const { insertDocFunc } = props.meteorSubd;
+
+		if (name) {
+			// kick-off server-side methods to store in DB, here
+			console.log(`Submit on Company Create form. Name: ${name}`);
+			insertDocFunc({ name });
+		}
+
+		setSubmitting(false);
+	}
+})(CompanyCreateForm);
+
+export { formikEnhancer as CompanyCreateForm};
+```
+
+- [x] One "form" component to directly handle handle form concerns (formik, yup, some UI)
