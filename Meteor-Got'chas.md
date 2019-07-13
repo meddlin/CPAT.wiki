@@ -7,3 +7,7 @@ Non-Meteor code (i.e. npm callbacks) must run in a Fiber
 **Fibers Docs**
 
 [https://www.npmjs.com/package/fibers](https://www.npmjs.com/package/fibers)
+
+**Related:** Node.js child processes
+
+[https://www.freecodecamp.org/news/node-js-child-processes-everything-you-need-to-know-e69498fe970a/](https://www.freecodecamp.org/news/node-js-child-processes-everything-you-need-to-know-e69498fe970a/)
