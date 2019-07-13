@@ -7,6 +7,10 @@ Come here to discover where things are!
 
 ### Research & Development
 
+PDF Scraping
+
+[https://github.com/pdfminer/pdfminer.six](https://github.com/pdfminer/pdfminer.six)
+
 Capturing 2G/3G/4G data
 
 The CPAT project may not be able to take a deep-dive into gathering this type of data due to financial and/or legal limitations. However, a cursory entry point, could be demonstrated with means like those in this article.
