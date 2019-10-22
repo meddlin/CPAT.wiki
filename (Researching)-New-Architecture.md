@@ -29,9 +29,19 @@ DotNET Reactive: https://github.com/dotnet/reactive
 - Reactivity is *theoretically* possible: https://github.com/ReactiveX/RxPY
 - Flask is available for simple RESTful API
 
+#### Related
+
+Python Library for Docker Engine: https://github.com/docker/docker-py This might be useful for automating kicking off scripts, in their own containers for portability, from behind the "OSINT API"
+
 ### CockroachDB
 
 - "easily" distributed
 - real-time?
 - ACID-compliant
 - distributed + ACID => fault-tolerant
+
+#### Related
+
+Experimental Changefeed feature: https://www.cockroachlabs.com/docs/stable/changefeed-for.html (The enterprise version of this would be 'create changefeed')
+
+Change Data Capture, also related to "changefeed": https://www.cockroachlabs.com/docs/stable/change-data-capture.html#create-a-core-changefeed
