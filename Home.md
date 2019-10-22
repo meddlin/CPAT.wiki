@@ -7,6 +7,8 @@ Come here to discover where things are!
 
 ### Research & Development
 
+New Architecture for next version
+
 [(Researching) New Architecture](https://github.com/meddlin/cpat/wiki/(Researching)-New-Architecture)
 
 PDF Scraping
