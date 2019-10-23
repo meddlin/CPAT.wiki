@@ -21,6 +21,8 @@ SignalR for .NET Core: https://docs.microsoft.com/en-us/aspnet/core/signalr/intr
 
 DotNET Reactive: https://github.com/dotnet/reactive
 
+Connect C#/.NET Core to CockroachDB: https://www.cockroachlabs.com/docs/stable/build-a-csharp-app-with-cockroachdb.html
+
 ### Python API
 
 - Also GraphQL?
