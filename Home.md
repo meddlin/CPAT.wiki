@@ -3,6 +3,7 @@ Come here to discover where things are!
 ## Automation
 - [Python Scripts](https://github.com/meddlin/cpat/wiki/Python-Scripts)
 - .NET Core
+- Metasploit REST Endpoints: [https://metasploit.help.rapid7.com/docs/rest-api-endpoints](https://metasploit.help.rapid7.com/docs/rest-api-endpoints)
 
 ## Research & Development
 
