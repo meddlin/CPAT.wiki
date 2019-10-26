@@ -17,6 +17,9 @@ The new architecture will be based on micro-services in order to scale out and/o
 - How to read a changefeed from CockroachDB?
 
 #### Related
+
+Wiki: [Building-GraphQL-Server-in-.NET-Core](Building-GraphQL-Server-in-.NET-Core)
+
 SignalR for .NET Core: https://docs.microsoft.com/en-us/aspnet/core/signalr/introduction?view=aspnetcore-3.0
 
 DotNET Reactive: https://github.com/dotnet/reactive
