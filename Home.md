@@ -2,6 +2,8 @@ Come here to discover where things are!
 
 ## Design
 
+[Design: Choosing when data should be reactive/non-reactive](https://github.com/meddlin/cpat/wiki/Design:-Choosing-when-data-should-be-reactive-non-reactive)
+
 ## Automation
 - [Python Scripts](https://github.com/meddlin/cpat/wiki/Python-Scripts)
 - .NET Core
