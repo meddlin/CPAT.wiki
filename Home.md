@@ -22,6 +22,10 @@ Generic and thorough explanation of OSINT and information gathering. Very useful
 
 [http://www.pentest-standard.org/index.php/Intelligence_Gathering#General](http://www.pentest-standard.org/index.php/Intelligence_Gathering#General)
 
+### OSINT Tools
+
+- spiderfoot: [https://securitytrails.com/blog/spiderfoot-osint-automation-tool](https://securitytrails.com/blog/spiderfoot-osint-automation-tool)
+
 ### Reconnaissance 
 
 **PDF Scraping**: [https://github.com/pdfminer/pdfminer.six](https://github.com/pdfminer/pdfminer.six)
