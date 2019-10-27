@@ -1,6 +1,6 @@
 Come here to discover where things are!
 
-*Things are moving around a lot.*
+NOTE: *Things are moving around a lot.*
 
 ## Design
 
