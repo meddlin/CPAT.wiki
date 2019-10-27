@@ -9,6 +9,10 @@ The new architecture will be based on micro-services in order to scale out and/o
 - SSR is possible
 - PWA and offline-first is possible
 
+#### Related
+
+Example: Connecting React to SignalR Server [https://codingblast.com/asp-net-core-signalr-chat-react/](https://codingblast.com/asp-net-core-signalr-chat-react/)
+
 ### GraphQL .NET Core runtime/API
 
 - SignalR: to support web sockets
