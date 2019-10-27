@@ -21,6 +21,8 @@ Come here to discover where things are!
 
 Notes: [Cockroach DB Notes](https://github.com/meddlin/cpat/wiki/Cockroach-DB-Notes)
 
+.NET Tutorial (works w/ .NET Core): [https://www.cockroachlabs.com/docs/stable/build-a-csharp-app-with-cockroachdb.html#insecure](https://www.cockroachlabs.com/docs/stable/build-a-csharp-app-with-cockroachdb.html#insecure)
+
 Download: [https://www.cockroachlabs.com/docs/stable/install-cockroachdb-windows.html](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-windows.html)
 
 Run locally (Windows): [https://www.cockroachlabs.com/docs/stable/start-a-local-cluster.html](https://www.cockroachlabs.com/docs/stable/start-a-local-cluster.html)
