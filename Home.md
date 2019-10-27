@@ -15,6 +15,14 @@ Come here to discover where things are!
 
 [(Researching) New Architecture](https://github.com/meddlin/cpat/wiki/(Researching)-New-Architecture)
 
+### Databases (potential choices)
+
+#### Cockroach DB
+
+Download: [https://www.cockroachlabs.com/docs/stable/install-cockroachdb-windows.html](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-windows.html)
+
+Run locally (Windows): [https://www.cockroachlabs.com/docs/stable/start-a-local-cluster.html](https://www.cockroachlabs.com/docs/stable/start-a-local-cluster.html)
+
 ### OSINT (General)
 
 Topics and articles covering the use of OSINT in a pen-test, the various types of OSINT, information gathering, etc. Trying to answer the questions: 
