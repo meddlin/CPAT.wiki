@@ -19,6 +19,8 @@ Come here to discover where things are!
 
 #### Cockroach DB
 
+Notes: [Cockroach DB Notes](https://github.com/meddlin/cpat/wiki/Cockroach-DB-Notes)
+
 Download: [https://www.cockroachlabs.com/docs/stable/install-cockroachdb-windows.html](https://www.cockroachlabs.com/docs/stable/install-cockroachdb-windows.html)
 
 Run locally (Windows): [https://www.cockroachlabs.com/docs/stable/start-a-local-cluster.html](https://www.cockroachlabs.com/docs/stable/start-a-local-cluster.html)
