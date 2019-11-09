@@ -42,6 +42,14 @@ Connect C#/.NET Core to CockroachDB: https://www.cockroachlabs.com/docs/stable/b
 
 Python Library for Docker Engine: https://github.com/docker/docker-py This might be useful for automating kicking off scripts, in their own containers for portability, from behind the "OSINT API"
 
+### Rx.NET (System.Reactive)
+
+What started as ReactiveX, had a C# adoption called Rx.NET, which was then adopted into official .NET as of 4.x.
+
+ReactiveX Site: [http://reactivex.io/](http://reactivex.io/)
+
+ReactiveX Design Guidelines: [https://github.com/dotnet/reactive/blob/master/Rx.NET/Documentation/Rx%20Design%20Guidelines.pdf](https://github.com/dotnet/reactive/blob/master/Rx.NET/Documentation/Rx%20Design%20Guidelines.pdf)
+
 ### CockroachDB
 
 - "easily" distributed
