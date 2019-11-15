@@ -70,3 +70,7 @@ Run locally (Windows): [https://www.cockroachlabs.com/docs/stable/start-a-local-
 Experimental Changefeed feature: https://www.cockroachlabs.com/docs/stable/changefeed-for.html (The enterprise version of this would be 'create changefeed')
 
 Change Data Capture, also related to "changefeed": https://www.cockroachlabs.com/docs/stable/change-data-capture.html#create-a-core-changefeed
+
+### Kafka
+
+Understanding Kafka: [https://medium.com/swlh/understanding-kafka-a-distributed-streaming-platform-9a0360b99de8](https://medium.com/swlh/understanding-kafka-a-distributed-streaming-platform-9a0360b99de8)
