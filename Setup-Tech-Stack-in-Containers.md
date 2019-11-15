@@ -13,20 +13,14 @@ sudo sh get-docker.sh
 
 [https://docs.docker.com/install/linux/docker-ce/ubuntu/](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 
-### Cockroach DB
-
-
-
 ### Kafka in Docker
 
 [https://blog.k2datascience.com/running-kafka-using-docker-332207aec73c](https://blog.k2datascience.com/running-kafka-using-docker-332207aec73c)
 
 ## Docker
 
-Elasticsearch, Getting Started
+Cockroach DB: [https://github.com/meddlin/cpat/wiki/CockroachDB-Getting-Started](https://github.com/meddlin/cpat/wiki/CockroachDB-Getting-Started)
 
-[https://github.com/meddlin/cpat/wiki/Docker-Elasticsearch-Getting-Started](https://github.com/meddlin/cpat/wiki/Docker-Elasticsearch-Getting-Started)
+Elasticsearch, Getting Started: [https://github.com/meddlin/cpat/wiki/Docker-Elasticsearch-Getting-Started](https://github.com/meddlin/cpat/wiki/Docker-Elasticsearch-Getting-Started)
 
-Gitlab, Getting Started
-
-[https://www.linode.com/docs/development/version-control/install-gitlab-with-docker/#manage-the-gitlab-container](https://www.linode.com/docs/development/version-control/install-gitlab-with-docker/#manage-the-gitlab-container)
+Gitlab, Getting Started: [https://www.linode.com/docs/development/version-control/install-gitlab-with-docker/#manage-the-gitlab-container](https://www.linode.com/docs/development/version-control/install-gitlab-with-docker/#manage-the-gitlab-container)
