@@ -74,3 +74,5 @@ Change Data Capture, also related to "changefeed": https://www.cockroachlabs.com
 ### Kafka
 
 Understanding Kafka: [https://medium.com/swlh/understanding-kafka-a-distributed-streaming-platform-9a0360b99de8](https://medium.com/swlh/understanding-kafka-a-distributed-streaming-platform-9a0360b99de8)
+
+Confluent (free version): [https://www.confluent.io/download/](https://www.confluent.io/download/) -- *Is this is a good option for monitoring Kafka architecture outside of IoT?*
