@@ -10,6 +10,7 @@ NOTE: *Things are moving around a lot.*
 - [Python Scripts](https://github.com/meddlin/cpat/wiki/Python-Scripts)
 - .NET Core
 - Metasploit REST Endpoints: [https://metasploit.help.rapid7.com/docs/rest-api-endpoints](https://metasploit.help.rapid7.com/docs/rest-api-endpoints)
+- [Setup tech stack containers](https://github.com/meddlin/cpat/wiki/Setup-Tech-Stack-in-Containers)
 
 ## Research & Development
 
