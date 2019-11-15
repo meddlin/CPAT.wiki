@@ -73,20 +73,8 @@ sudo docker exec -it roach1 ./cockroach init --insecure
 
 [https://blog.k2datascience.com/running-kafka-using-docker-332207aec73c](https://blog.k2datascience.com/running-kafka-using-docker-332207aec73c)
 
-### Elasticsearch in Docker
+## Docker
 
-*Optional*: pull the image
+Elasticsearch, Getting Started
 
-This will setup an insecure single-node "cluster" for testing.
-
-```bash
-sudo docker pull docker.elastic.co/elasticsearch/elasticsearch:7.4.2
-```
-
-```bash
-sudo docker run \
--p 9200:9200 -p 9300:9300 \
--e "discovery.type=single-node" docker.elastic.co/elasticsearch/elasticsearch:7.4.2
-```
-
-[https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html](https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html)
+[https://github.com/meddlin/cpat/wiki/Docker-Elasticsearch-Getting-Started](https://github.com/meddlin/cpat/wiki/Docker-Elasticsearch-Getting-Started)
