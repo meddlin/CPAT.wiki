@@ -2,6 +2,11 @@ Come here to discover where things are!
 
 NOTE: *Things are moving around a lot.*
 
+## Table of Contents
+
+- [Archived Projects](https://github.com/meddlin/cpat/wiki/Archived-Projects)
+
+
 ## Design
 
 [Design: Choosing when data should be reactive/non-reactive](https://github.com/meddlin/cpat/wiki/Design:-Choosing-when-data-should-be-reactive-non-reactive)
