@@ -1,0 +1,1 @@
+These projects were used to prove various concepts in individual pieces before the functional pieces were pulled into the main CPAT application.
